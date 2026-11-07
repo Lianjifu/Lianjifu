@@ -48,11 +48,22 @@
 
 ![可观测平台](https://img.shields.io/badge/可观测平台-111927?style=for-the-badge&logo=prometheus&logoColor=white&width=240)
 
-- **[intelligent-operations-observability-platform](https://github.com/Lianjifu/intelligent-operations-observability-platform)** · Vue 技术栈· 持续迭代
+- **[intelligent-operations-observability-platform](https://github.com/Lianjifu/intelligent-operations-observability-platform)** · Vue 技术栈 · 持续迭代
   智能系统运维可观测性平台。
 
   配套: [ai-operations-observability](https://github.com/Lianjifu/ai-operations-observability) · [ai-security-observability](https://github.com/Lianjifu/ai-security-observability)
 
+![代码平台](https://img.shields.io/badge/代码平台-111927?style=for-the-badge&logo=git&logoColor=white&width=240)
+
+- **[QiZhiDaCodePlatform](https://github.com/Lianjifu/QiZhiDaCodePlatform)** · Python 技术栈 · 持续迭代
+  面向企业研发团队的 AI 编程与工程协作平台,覆盖代码生成、评审、部署全流程。
+
+## 笔记解读
+
+![OpenClaw 源码解读](https://img.shields.io/badge/OpenClaw_源码解读-111927?style=for-the-badge&logo=markdown&logoColor=white&width=240)
+
+- **[notes-openclaw](https://github.com/Lianjifu/notes-openclaw)** · HTML · 持续更新
+  OpenClaw 源码解读笔记。
 
 ## 写在「数字思想星空」
 
