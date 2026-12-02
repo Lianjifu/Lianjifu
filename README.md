@@ -37,34 +37,33 @@
 
 ## 代码项目
 
-![数字伙伴平台](https://img.shields.io/badge/数字伙伴平台-111927?style=for-the-badge&logo=robotframework&logoColor=white&width=240)
+[![企智搭 · 数字伙伴平台](https://img.shields.io/badge/企智搭·数字伙伴平台-111927?style=for-the-badge&logo=robotframework&logoColor=white)](https://github.com/Lianjifu/QiZhiDaPartnerPlatform)
 
-- **[QiZhiDaPartnerPlatform](https://github.com/Lianjifu/QiZhiDaPartnerPlatform)** · Go 技术栈 · ⭐1 · 持续迭代
-  企智搭 · 数字伙伴平台:面向企业的 AI 数字员工与数字伙伴平台,提供 7×24 小时陪伴式协作。
+`QiZhiDaPartnerPlatform` · Go · ⭐1 · 持续迭代
+面向企业的 AI 数字员工与数字伙伴平台,提供 7×24 小时陪伴式协作。
 
-![智能体平台](https://img.shields.io/badge/智能体平台-111927?style=for-the-badge&logo=probot&logoColor=white&width=240)
+[![企智搭 · 智能体平台](https://img.shields.io/badge/企智搭·智能体平台-111927?style=for-the-badge&logo=probot&logoColor=white)](https://github.com/Lianjifu/QiZhiDaAgentPlatform)
 
-- **[QiZhiDaAgentPlatform](https://github.com/Lianjifu/QiZhiDaAgentPlatform)** · Python 技术栈 · 持续迭代
-  企智搭 · 智能体平台:面向中小企业的智能体构建与运营平台,让企业无需懂技术也能搭出能干活的智能体。
+`QiZhiDaAgentPlatform` · Python · 持续迭代
+面向中小企业的智能体构建与运营平台,让企业无需懂技术也能搭出能干活的智能体。
 
-![可观测平台](https://img.shields.io/badge/可观测平台-111927?style=for-the-badge&logo=prometheus&logoColor=white&width=240)
+[![智能系统运维可观测平台](https://img.shields.io/badge/智能系统运维可观测平台-111927?style=for-the-badge&logo=prometheus&logoColor=white)](https://github.com/Lianjifu/intelligent-operations-observability-platform)
 
-- **[intelligent-operations-observability-platform](https://github.com/Lianjifu/intelligent-operations-observability-platform)** · Vue 技术栈 · 持续迭代
-  智能系统运维可观测性平台。
+`intelligent-operations-observability-platform` · Vue · 持续迭代
+智能系统运维可观测性平台。
+配套笔记:[ai-operations-observability](https://github.com/Lianjifu/ai-operations-observability) · [ai-security-observability](https://github.com/Lianjifu/ai-security-observability)
 
-  配套: [ai-operations-observability](https://github.com/Lianjifu/ai-operations-observability) · [ai-security-observability](https://github.com/Lianjifu/ai-security-observability)
+[![企智搭 · 代码平台](https://img.shields.io/badge/企智搭·代码平台-111927?style=for-the-badge&logo=git&logoColor=white)](https://github.com/Lianjifu/QiZhiDaCodePlatform)
 
-![代码平台](https://img.shields.io/badge/代码平台-111927?style=for-the-badge&logo=git&logoColor=white&width=240)
-
-- **[QiZhiDaCodePlatform](https://github.com/Lianjifu/QiZhiDaCodePlatform)** · Python 技术栈 · 持续迭代
-  企智搭 · 代码平台:面向企业研发团队的 AI 编程与工程协作平台,读代码、改代码、跑命令,每一步留痕可查。
+`QiZhiDaCodePlatform` · Python · 持续迭代
+面向企业研发团队的 AI 编程与工程协作平台,读代码、改代码、跑命令,每一步留痕可查。
 
 ## 笔记解读
 
-![OpenClaw 源码解读](https://img.shields.io/badge/OpenClaw_源码解读-111927?style=for-the-badge&logo=markdown&logoColor=white&width=240)
+[![OpenClaw 源码手记](https://img.shields.io/badge/OpenClaw源码手记-111927?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/Lianjifu/notes-openclaw)
 
-- **[notes-openclaw](https://github.com/Lianjifu/notes-openclaw)** · HTML · 持续更新
-  OpenClaw 源码解读笔记。
+`notes-openclaw` · HTML · 持续更新
+OpenClaw 源码解读笔记。
 
 ## 写在「数字思想星空」
 
@@ -72,8 +71,8 @@
 
 | 专题 | 探索内容 | 篇数 | 入口 |
 | --- | --- | --- | --- |
-| 企智搭 · 智能中台产品设计手记 | 十五个能力域的边界与实现 | 36 | [阅读 →](https://www.lianjifu.cn/categories/agent-platform/) |
-| 企智搭 · 数字伙伴产品设计手记 | 岗位数字员工的产品设计 | 33 | [阅读 →](https://www.lianjifu.cn/categories/digital-partner/) |
+| 智能中台产品设计手记 | 十五个能力域的边界与实现 | 36 | [阅读 →](https://www.lianjifu.cn/categories/agent-platform/) |
+| 数字伙伴产品设计手记 | 岗位数字员工的产品设计 | 33 | [阅读 →](https://www.lianjifu.cn/categories/digital-partner/) |
 | 智能安全运营产品设计手记 | 连接感知、研判、溯源与响应 | 31 | [阅读 →](https://www.lianjifu.cn/categories/observable-security/) |
 | Claude Code 源码手记 | 理解 Agent 的源码结构与运行机制 | 28 | [阅读 →](https://www.lianjifu.cn/categories/claude-code/) |
 | 智能系统运维产品设计手记 | 从故障诊断到决策与自动化执行 | 27 | [阅读 →](https://www.lianjifu.cn/categories/observable-ops/) |
